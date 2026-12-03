@@ -1,0 +1,106 @@
+# Featured projects, grouped by category.
+# To add a project, append an item to the right group; the page renders it automatically.
+# Fields: name, icon, url, en, zh, tags (optional), archived (optional)
+
+- title: Desktop Apps
+  title_zh: 桌面应用
+  items:
+    - name: Swiftlet
+      icon: "✉️"
+      url: https://github.com/coldhighsun/Swiftlet
+      en: Fast, private, cross-platform desktop email client with unified inbox, full-text search and encrypted local storage.
+      zh: 快速、注重隐私的跨平台桌面邮件客户端，支持统一收件箱、全文搜索与本地加密存储
+      tags: [".NET 11", "Avalonia"]
+    - name: DeskBuddy
+      icon: "🐾"
+      url: https://github.com/coldhighsun/DeskBuddy
+      en: A desktop pet for work computers. It lives on your desktop, reacts to what you are doing, and stays out of the way.
+      zh: 工作电脑上的桌面宠物，会对你的操作做出反应，又不会打扰你
+      tags: [".NET"]
+    - name: ProcX
+      icon: "🧰"
+      url: https://github.com/coldhighsun/ProcX
+      en: An open-source replacement for the Windows Task Manager.
+      zh: 开源的 Windows 任务管理器替代品
+      tags: [".NET 11", "WPF"]
+    - name: FluxTick
+      icon: "📉"
+      url: https://github.com/coldhighsun/FluxTick
+      en: A lightweight, open-source desktop widget for tracking multiple financial markets at a glance.
+      zh: 轻量开源的桌面小组件，一眼掌握多个金融市场行情
+      tags: [".NET"]
+    - name: PayBeat
+      icon: "💰"
+      url: https://github.com/coldhighsun/PayBeat
+      en: A lightweight floating widget that shows your real-time earnings as the workday ticks by.
+      zh: 轻量级悬浮组件，随工作日流逝实时显示你的收入
+      tags: [".NET"]
+    - name: ManagedDrive
+      icon: "🗄️"
+      url: https://github.com/coldhighsun/ManagedDrive
+      en: A Windows RAM disk manager. Create, mount and manage in-memory volumes that appear as normal drive letters in Explorer.
+      zh: Windows 内存盘（RAM Disk）管理工具，创建并挂载的内存卷会像普通盘符一样出现在资源管理器中
+      tags: [".NET 10", "WinFsp"]
+
+- title: Developer Tools
+  title_zh: 开发者工具
+  items:
+    - name: GitWorktreeMonitor
+      icon: "🌳"
+      url: https://github.com/coldhighsun/GitWorktreeMonitor
+      en: See what every AI agent is doing in every git worktree, live, in one browser tab.
+      zh: 在一个浏览器标签页中，实时查看每个 git worktree 里各个 AI Agent 的工作状态
+      tags: [".NET", "AI agents"]
+    - name: Sloc
+      icon: "📈"
+      url: https://github.com/coldhighsun/Sloc
+      en: A .NET CLI tool for counting lines of source code. Auto-detects 63 languages, five output formats, per-file details and comment-health indicators.
+      zh: .NET 命令行工具，统计源代码行数；自动识别 63 种语言，支持五种输出格式，提供逐文件明细与注释健康度指标
+      tags: [".NET tool", "CLI"]
+    - name: AIUsageMonitor
+      icon: "📊"
+      url: https://github.com/coldhighsun/AIUsageMonitor
+      en: Read-only CLI/WPF analytics for Claude Code's local usage data, with usage reports and cost estimates. No Anthropic API calls.
+      zh: 基于 Claude Code 本地数据的只读分析工具，提供用量报告与成本估算，无需调用 Anthropic API
+      tags: ["CLI", "WPF"]
+      archived: true
+
+- title: .NET Libraries
+  title_zh: .NET 类库
+  items:
+    - name: GhostTick
+      icon: "⏱️"
+      url: https://github.com/coldhighsun/GhostTick
+      en: High-precision timer toolkit. Delivers TimerEvent values via System.Threading.Channels using a hybrid sleep+spin strategy.
+      zh: 高精度计时器工具包，基于 Channels 投递事件，采用睡眠+自旋混合策略实现亚毫秒级精度
+      tags: ["Channels", "low-latency"]
+    - name: HealthMonitor
+      icon: "❤️‍🩹"
+      url: https://github.com/coldhighsun/HealthMonitor
+      en: Monitors application health via periodic heartbeats, firing Degraded and Recovered events on state transitions.
+      zh: 通过周期心跳检测应用状态，并在状态切换时触发 Degraded / Recovered 事件
+      tags: ["observability"]
+    - name: ThrottledLogging
+      icon: "🔇"
+      url: https://github.com/coldhighsun/ThrottledLogging
+      en: A time-interval-based log throttler that suppresses repeated entries per key and reports the suppressed count on resume.
+      zh: 基于时间窗口的日志限流器，按 Key 抑制重复日志，并在恢复时报告被抑制次数
+      tags: ["observability"]
+    - name: WebSocketFlow
+      icon: "🔌"
+      url: https://github.com/coldhighsun/WebSocketFlow
+      en: Extension methods for WebSocket that simplify receiving complete messages and asynchronously enumerating incoming messages.
+      zh: 针对 WebSocket 的扩展方法，简化完整消息的接收与异步消息流的枚举
+      tags: ["WebSocket", "async"]
+    - name: ClamClient.Net
+      icon: "🦠"
+      url: https://github.com/coldhighsun/ClamClient.Net
+      en: Async ClamAV (clamd) client with TCP and Unix socket support and built-in connection pooling.
+      zh: 异步 ClamAV 客户端，支持 TCP / Unix Socket，内置连接池
+      tags: ["ClamAV", "sockets"]
+    - name: GitHubReleaseUpdater
+      icon: "🚀"
+      url: https://github.com/coldhighsun/GitHubReleaseUpdater
+      en: A dependency-free library that turns GitHub Releases into an update source — check, download with progress, verify SHA-256.
+      zh: 零依赖类库，把 GitHub Releases 作为应用更新源：检查新版本、带进度下载并校验 SHA-256
+      tags: [".NET 10", "zero-dependency"]

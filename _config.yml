@@ -1,9 +1,11 @@
 theme: jekyll-theme-cayman
 
-title: coldhighsun
-description: ".NET Backend Engineer — open-source tools & infrastructure libraries / .NET 后端工程师 · 开源工具与基础设施库"
+title: Gaoyang
+description: ".NET backend engineer — open-source desktop apps, developer tools & infrastructure libraries / .NET 后端工程师 · 开源桌面应用、开发者工具与基础设施库"
 
 lang: en
+
+show_downloads: false
 
 # Jekyll skips dot-prefixed directories unless they are listed here
 include:

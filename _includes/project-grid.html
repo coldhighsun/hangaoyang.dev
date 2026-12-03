@@ -1,0 +1,23 @@
+{% for group in site.data.projects %}
+<section class="project-group">
+  <h3 class="group-title">{{ group.title }} <span class="group-title-zh">/ {{ group.title_zh }}</span></h3>
+  <div class="project-grid">
+    {% for p in group.items %}
+    <a class="project-card{% if p.archived %} is-archived{% endif %}" href="{{ p.url }}">
+      <div class="card-head">
+        <span class="card-icon" aria-hidden="true">{{ p.icon }}</span>
+        <span class="card-name">{{ p.name }}</span>
+        {% if p.archived %}<span class="badge badge-archived">Archived</span>{% endif %}
+      </div>
+      <p class="card-en">{{ p.en }}</p>
+      <p class="card-zh" lang="zh-CN">{{ p.zh }}</p>
+      {% if p.tags %}
+      <ul class="card-tags">
+        {% for t in p.tags %}<li>{{ t }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

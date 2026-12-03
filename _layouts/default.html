@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+
+{% seo %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <header class="page-header" role="banner">
+      <div class="header-inner">
+        <h1 class="project-name">{{ page.title | default: site.title }}</h1>
+        <p class="project-tagline">{{ page.tagline }}</p>
+        <p class="project-tagline-zh" lang="zh-CN">{{ page.tagline_zh }}</p>
+        <div class="header-actions">
+          <a href="https://github.com/coldhighsun" class="btn">GitHub</a>
+          <a href="https://github.com/coldhighsun?tab=repositories" class="btn">All repositories</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      {{ content }}
+
+      <footer class="site-footer">
+        <span class="site-footer-credits">&copy; {{ site.time | date: "%Y" }} Gaoyang · Built with <a href="https://pages.github.com">GitHub Pages</a></span>
+      </footer>
+    </main>
+  </body>
+</html>
